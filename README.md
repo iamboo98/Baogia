@@ -5,6 +5,7 @@ App web nhỏ để lập bảng báo giá và xuất thành ảnh, gửi khách
 ## Tính năng
 
 - Nhập hạng mục gồm tên, đơn vị tính, số lượng và đơn giá. Thành tiền và tổng cộng tự tính.
+- **Ảnh thiết bị / vật tư** (không bắt buộc): bấm biểu tượng máy ảnh ở đầu dòng hạng mục để chụp hoặc chọn ảnh. Ảnh hiện cạnh tên hạng mục trong ảnh gửi khách và file PDF. Có thể đổi hoặc bỏ ảnh. Ảnh được tự thu nhỏ để lưu gọn trên máy.
 - Gõ giá nhanh: `350k` thành 350.000, `1.5tr` thành 1.500.000.
 - Tự ghi tổng tiền bằng chữ.
 - Có thể thêm giảm giá, VAT, ghi chú và tên khách hàng (không bắt buộc).
